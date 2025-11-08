@@ -1,0 +1,110 @@
+// Max Widths
+$maxWidth-none: none;
+$maxWidth-xs: 20rem;
+$maxWidth-sm: 24rem;
+$maxWidth-md: 28rem;
+$maxWidth-lg: 32rem;
+$maxWidth-xl: 36rem;
+$maxWidth-2xl: 42rem;
+$maxWidth-3xl: 48rem;
+$maxWidth-4xl: 56rem;
+$maxWidth-full: 100%;
+$maxWidth-wrapper: $maxWidth-2xl;
+
+// Spacing
+$spacing-px: 1px;
+$spacing-0: 0;
+$spacing-1: 0.25rem;
+$spacing-2: 0.5rem;
+$spacing-3: 0.75rem;
+$spacing-4: 1rem;
+$spacing-5: 1.25rem;
+$spacing-6: 1.5rem;
+$spacing-8: 2rem;
+$spacing-10: 2.5rem;
+$spacing-12: 3rem;
+$spacing-16: 4rem;
+$spacing-20: 5rem;
+$spacing-24: 6rem;
+$spacing-32: 8rem;
+
+// Fonts
+$font-sans: Roboto, system-ui, -apple-system, BlinkMacSystemFont,
+  "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+  "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+$font-serif: "Roboto Mono", monospace;
+
+$font-body: $font-serif;
+$font-heading: $font-sans;
+
+// Font weights
+$fontWeight-normal: 400;
+$fontWeight-medium: 500;
+$fontWeight-semibold: 600;
+$fontWeight-bold: 700;
+$fontWeight-extrabold: 800;
+$fontWeight-black: 900;
+
+// Font sizes & line heights
+$fontSize-root: 16px;
+$lineHeight-none: 1;
+$lineHeight-tight: 1.1;
+$lineHeight-normal: 1.5;
+$lineHeight-relaxed: 1.625;
+
+// Minor Third Type Scale (1.200)
+$fontSize-0: 0.833rem;
+$fontSize-1: 1rem;
+$fontSize-2: 1.2rem;
+$fontSize-3: 1.44rem;
+$fontSize-4: 1.728rem;
+$fontSize-5: 2.074rem;
+$fontSize-6: 2.488rem;
+$fontSize-7: 2.986rem;
+
+// Colors
+// $color-primary: #00d68e;
+// $color-text: #fdfdfd;
+// $color-text-light: #bababa;
+// $color-heading: #c495fc;
+// $color-heading-black: #f3f5f6;
+// $color-accent: #c495fc;
+// $color-background: #212121;
+// $color-background-secondary: #474747;
+
+$color-primary-light: #00d68e;
+$color-primary-dark: #00b47a;
+
+$color-bg-light: #fdfdfd;
+$color-bg-dark: #212121;
+
+$color-bg-secondary-light: #f5f5f5;
+$color-bg-secondary-dark: #474747;
+
+$color-text-light: #212121;
+$color-text-dark: #fdfdfd;
+
+$color-heading-light: #2b2b2b;
+$color-heading-dark: #c495fc;
+
+$color-accent-light: #6200ee;
+$color-accent-dark: #c495fc;
+
+:root {
+  // Light theme (default)
+  --color-primary: #{$color-primary-light};
+  --color-background: #{$color-bg-light};
+  --color-background-secondary: #{$color-bg-secondary-light};
+  --color-text: #{$color-text-light};
+  --color-heading: #{$color-heading-light};
+  --color-accent: #{$color-accent-light};
+}
+
+[data-theme="dark"] {
+  --color-primary: #{$color-primary-dark};
+  --color-background: #{$color-bg-dark};
+  --color-background-secondary: #{$color-bg-secondary-dark};
+  --color-text: #{$color-text-dark};
+  --color-heading: #{$color-heading-dark};
+  --color-accent: #{$color-accent-dark};
+}

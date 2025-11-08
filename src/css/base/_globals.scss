@@ -1,0 +1,7 @@
+@use "abstracts/variables" as vars;
+
+.global-wrapper {
+  margin: vars.$spacing-0 auto;
+  max-width: vars.$maxWidth-wrapper;
+  padding: vars.$spacing-10 vars.$spacing-5;
+}
