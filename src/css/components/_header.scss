@@ -1,0 +1,54 @@
+@use "abstracts/variables" as vars;
+
+header.site-header {
+  .header-title {
+    margin: 0;
+    font-family: vars.$font-heading;
+    letter-spacing: -0.025em;
+    line-height: vars.$line-height-snug;
+    font-weight: vars.$font-weight-black;
+    text-wrap: balance;
+    font-size: vars.$font-size-4;
+    font-size: vars.$font-size-4;
+    line-height: vars.$line-height-tight;
+  }
+
+  .header-logo {
+    display: inline-block;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--primary);
+
+    &:hover {
+      opacity: initial;
+    }
+  }
+
+  .letter-roll-animation {
+    &:hover {
+      .letter {
+        transform: translateY(0);
+      }
+    }
+
+    .word {
+      font-weight: vars.$font-weight-black;
+      overflow: hidden;
+    }
+
+    .letter {
+      position: relative;
+      display: inline-flex;
+      flex-flow: column;
+      font-size: vars.$font-size-4 ;
+      line-height: vars.$line-height-tight;
+      height: calc(#{vars.$font-size-4 * vars.$line-height-tight} + 1px);
+      transform: translateY(-100%);
+      transition: transform .5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+
+      &:before {
+        content: attr(data-letter);
+      }
+    }
+  }
+}

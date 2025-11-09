@@ -1,0 +1,40 @@
+// map get helper
+@function get($map, $key, $fallback: null) {
+  @if map-has-key($map, $key) {
+    @return map-get($map, $key);
+  }
+
+  @return $fallback;
+}
+
+// clamp helper
+@function clamp-size($min, $max, $min-vw: 320, $max-vw: 1280) {
+  $slope: (
+    $max - $min) / ($max-vw - $min-vw
+  );
+$y-intercept: $min - $slope * $min-vw;
+@return clamp(#{$min}px, #{$y-intercept}px + #{$slope * 100}vw, #{$max}px);
+}
+
+// color toner
+@function tone($color, $amount: 10%) {
+  @if (lightness($color) > 50%) {
+    @return darken($color, $amount);
+  }
+
+  @else {
+    @return lighten($color, $amount);
+  }
+}
+
+// spacing function
+@function space($key) {
+  @if map-has-key($spacing-scale, $key) {
+    @return map-get($spacing-scale, $key);
+  }
+
+  @else {
+    @warn "Unknown spacing key: #{$key}";
+    @return null;
+  }
+}

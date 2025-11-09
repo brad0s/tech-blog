@@ -17,6 +17,7 @@
     "sass": "^1.93.3"
   },
   "dependencies": {
+    "@11ty/eleventy-img": "^6.0.4",
     "browserslist": "^4.27.0"
   }
 }

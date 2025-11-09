@@ -1,7 +1,36 @@
+@use "sass:map";
 @use "abstracts/variables" as vars;
+
+:root {
+  --primary: #{map.get(vars.$themes, "dark", "primary")};
+  --surface: #{map.get(vars.$themes, "dark", "surface")};
+  --surface-secondary: #{map.get(vars.$themes, "dark", "surface-secondary")};
+  --surface-highlight: #{map.get(vars.$themes, "dark", "surface-highlight")};
+  --text: #{map.get(vars.$themes, "dark", "text")};
+  --text-on-surface-highlight: #{map.get(vars.$themes, "dark", "text-on-surface-highlight")};
+  --heading: #{map.get(vars.$themes, "dark", "heading")};
+  --accent: #{map.get(vars.$themes, "dark", "accent")};
+}
+
+[data-theme="light"] {
+  --primary: #{map.get(vars.$themes, "light", "primary")};
+  --surface: #{map.get(vars.$themes, "light", "surface")};
+  --surface-secondary: #{map.get(vars.$themes, "light", "surface-secondary")};
+  --surface-highlight: #{map.get(vars.$themes, "light", "surface-highlight")};
+  --text: #{map.get(vars.$themes, "light", "text")};
+  --text-on-surface-highlight: #{map.get(vars.$themes, "light", "text-on-surface-highlight")};
+  --heading: #{map.get(vars.$themes, "light", "heading")};
+  --accent: #{map.get(vars.$themes, "light", "accent")};
+}
 
 .global-wrapper {
   margin: vars.$spacing-0 auto;
-  max-width: vars.$maxWidth-wrapper;
+  max-width: vars.$max-width-wrapper;
   padding: vars.$spacing-10 vars.$spacing-5;
+}
+
+body {
+  background: var(--surface);
+  color: var(--text);
+  font-family: vars.$font-body;
 }

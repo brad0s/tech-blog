@@ -1,0 +1,46 @@
+@use 'abstracts/variables' as vars;
+
+body[data-theme="light"] {
+  #dark-mode {
+    .toggle {
+      background: #00a9ff;
+    }
+
+    .icon {
+      transform: translate(1.4rem, -50%) rotate(-45deg);
+      box-shadow: inset 6px -3px 3px 12px #ffce35, 0px 0px 5px 1px #ffce35;
+    }
+  }
+}
+
+#dark-mode {
+  position: absolute;
+  top: vars.$spacing-3;
+  right: vars.$spacing-3;
+  display: flex;
+  width: 3rem;
+  height: 1.5rem;
+  z-index: 1000;
+
+  .toggle {
+    position: relative;
+    flex: 1;
+    background: #514bf2;
+    border: unset;
+    border-radius: 1rem;
+    transition: background 0.3s ease-in-out;
+    cursor: pointer;
+  }
+
+  .icon {
+    position: absolute;
+    top: 50%;
+    left: 0.2rem;
+    transform: translate(0, -50%);
+    height: 1.25rem;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    box-shadow: inset 6px -3px 3px 0px #cdfdff;
+    transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+  }
+}

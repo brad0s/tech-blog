@@ -26,6 +26,7 @@ canvas,
 svg {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 input,
@@ -58,7 +59,6 @@ h6 {
   text-wrap: balance;
 }
 
-// #root,
-// #__next {
-//   isolation: isolate;
-// }
+#__root {
+  isolation: isolate;
+}

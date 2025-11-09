@@ -1,0 +1,51 @@
+@use 'abstracts/variables' as vars;
+@use 'abstracts/mixins' as mx;
+
+footer.site-footer {
+  padding: vars.$spacing-16 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-flow: wrap-reverse;
+  gap: vars.$spacing-3;
+
+  @include mx.breakpoint(wrap) {
+    justify-content: space-between;
+  }
+
+  .copyright {
+    text-align: center;
+  }
+
+  .socials-nav {
+    flex-grow: 1;
+
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: vars.$spacing-1 0;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+
+      @include mx.breakpoint(wrap) {
+        justify-content: flex-end;
+      }
+
+      li {
+        &:not(:last-child) {
+          &:after {
+            content: "\00A0•\00A0";
+            display: inline-block;
+            color: var(--text);
+          }
+        }
+      }
+
+      a {
+        color: var(--primary);
+      }
+    }
+  }
+}

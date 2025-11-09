@@ -1,0 +1,19 @@
+@use "sass:map";
+@use "abstracts/variables" as vars;
+// Usage: 
+// @include respond(md) { ... }
+// -> creates a min-width query for 768px and up
+
+@mixin breakpoint($breakpoint) {
+  $value: map.get(vars.$breakpoints, $breakpoint);
+
+  @if $value {
+    @media (min-width: $value) {
+      @content;
+    }
+  }
+
+  @else {
+    @warn "No breakpoint found for `#{$breakpoint}`. Check your $breakpoints map.";
+  }
+}

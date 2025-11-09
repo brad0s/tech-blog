@@ -14,19 +14,22 @@
     >
     <link
       rel="stylesheet"
-      href="css/main.css"
+      href="/css/main.css"
     >
+    <script src="/scripts/script.js"></script>
   </head>
 
   <body>
-    {% include "components/header.njk" %}
-
-    <main>
-      {% block content %}{% endblock %}
-    </main>
-
-
-    {% include "components/footer.njk" %}
+    <div id="__root">
+      {% include "components/dark-mode.njk" %}
+      <div class="global-wrapper">
+        {% include "components/header.njk" %}
+        <main id="page">
+          {% block content %}{% endblock %}
+        </main>
+        {% include "components/footer.njk" %}
+      </div>
+    </div>
   </body>
 
 </html>
